@@ -12,7 +12,7 @@ Pattern Library
   - [x] Array Stack
   - [x] Linked Stack
 - [ ] Queue
-  - [ ] Queue interface
+  - [x] Queue interface
   - [ ] ArrayQueue
   - [ ] LinkedQueue
   - [ ] CircularQueue (Interface)
